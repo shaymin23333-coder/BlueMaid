@@ -1,0 +1,9 @@
+*.blend
+*.blend1
+*.glb
+*.vrm
+*.zip
+*.sha256
+__pycache__/
+Thumbs.db
+.DS_Store

@@ -1,0 +1,88 @@
+{
+  "blender": "4.5.6 LTS",
+  "vrmAddon": "4.10.5",
+  "files": {
+    "BlueMaid.blend": {
+      "meshes": 17,
+      "bones": 108,
+      "textures": [
+        {
+          "name": "Pearl",
+          "path": "//Textures\\Portrait.png",
+          "packed": true,
+          "externalMatches": true,
+          "size": [
+            2048,
+            2048
+          ]
+        },
+        {
+          "name": "Ultramarine",
+          "path": "//Textures\\Satin.png",
+          "packed": true,
+          "externalMatches": true,
+          "size": [
+            2048,
+            2048
+          ]
+        }
+      ],
+      "unpackedDependencies": [],
+      "embeddedDocsMatch": true,
+      "actions": [
+        "Idle",
+        "Portrait",
+        "Run",
+        "TailSwing",
+        "Talk",
+        "Walk",
+        "Wave"
+      ],
+      "openedWithoutVrmAddon": true
+    },
+    "BlueMaid-VRM.blend": {
+      "meshes": 17,
+      "bones": 108,
+      "textures": [
+        {
+          "name": "Portrait",
+          "path": "//Textures\\Portrait.png",
+          "packed": true,
+          "externalMatches": true,
+          "size": [
+            2048,
+            2048
+          ]
+        },
+        {
+          "name": "Satin",
+          "path": "//Textures\\Satin.png",
+          "packed": true,
+          "externalMatches": true,
+          "size": [
+            2048,
+            2048
+          ]
+        }
+      ],
+      "unpackedDependencies": [],
+      "embeddedDocsMatch": true,
+      "actions": [
+        "T-Pose"
+      ],
+      "humanoidMappings": 54,
+      "springChains": 14,
+      "colliders": 15,
+      "metadataMatchesCandidate": true
+    }
+  },
+  "reexportTest": {
+    "passed": true,
+    "metadataMatchesCandidate": true,
+    "humanoidMappings": 54,
+    "springChains": 14,
+    "colliders": 15,
+    "note": "Temporary export used for verification; package VRM remains candidate-byte-identical."
+  },
+  "passed": true
+}

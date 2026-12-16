@@ -1,0 +1,75 @@
+[
+  {
+    "file": "BlueMaid.glb",
+    "bytes": 13247084,
+    "sha256": "9862357e422991c822b0a63beaad22316a742e8062f01e40058adb602d3e7deb",
+    "triangles": 195266,
+    "bones": 108,
+    "meshes": 17,
+    "actions": [
+      "Portrait",
+      "Idle",
+      "Wave",
+      "Walk",
+      "Run",
+      "TailSwing",
+      "Talk"
+    ],
+    "imagesEmbedded": 2,
+    "candidateByteIdentical": true,
+    "errors": 0,
+    "warnings": 0,
+    "warningDetails": []
+  },
+  {
+    "file": "BlueMaid-Lite.glb",
+    "bytes": 7844620,
+    "sha256": "378de7dbb3238959fae2d8dcb4601758fe6924ef48c6c0dbb5098c8009603aa1",
+    "triangles": 101667,
+    "bones": 108,
+    "meshes": 17,
+    "actions": [
+      "Portrait",
+      "Idle",
+      "Wave",
+      "Walk",
+      "Run",
+      "TailSwing",
+      "Talk"
+    ],
+    "imagesEmbedded": 2,
+    "candidateByteIdentical": true,
+    "errors": 0,
+    "warnings": 0,
+    "warningDetails": []
+  },
+  {
+    "file": "BlueMaid.vrm",
+    "bytes": 9499064,
+    "sha256": "837ab743a375373a5f89a4c30712207e1a92724a78be95e2b127b4429dbd2839",
+    "triangles": 195266,
+    "bones": 108,
+    "meshes": 17,
+    "actions": [],
+    "imagesEmbedded": 2,
+    "candidateByteIdentical": true,
+    "errors": 0,
+    "warnings": 2,
+    "warningDetails": [
+      {
+        "code": "MULTIPLE_EXTENSIONS",
+        "message": "This extension may be incompatible with other extensions for the object.",
+        "pointer": "/materials/0/extensions/KHR_materials_unlit"
+      },
+      {
+        "code": "MULTIPLE_EXTENSIONS",
+        "message": "This extension may be incompatible with other extensions for the object.",
+        "pointer": "/materials/1/extensions/KHR_materials_unlit"
+      }
+    ],
+    "humanoidMappings": 54,
+    "springChains": 14,
+    "colliders": 15,
+    "metadataMatchesCandidate": true
+  }
+]

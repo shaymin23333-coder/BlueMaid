@@ -1,0 +1,9 @@
+{
+  "pvSource": "BlueMaid-PV/revision-06.2/source/BlueMaid.glb",
+  "pvSourceSha256": "bdbead4a7b939f3e699e887a5a7af928bbe66db8d14c77605866dd53f6ec75b9",
+  "packageFile": "BlueMaid.glb",
+  "packageSha256": "9862357e422991c822b0a63beaad22316a742e8062f01e40058adb602d3e7deb",
+  "modelJsonIdenticalExceptAsset": true,
+  "binaryPayloadIdentical": true,
+  "differences": "asset copyright and source attribution metadata only"
+}

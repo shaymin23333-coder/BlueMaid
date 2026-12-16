@@ -1,0 +1,46 @@
+{
+  "BlueMaid.blend": {
+    "meshes": "0315ce1d44c889c0c499063b9a4dbba41a2b649b54af03e7f543fd6a852f0c06",
+    "bones": "dd2b214b044e6dfa5504e0ca8a5c4c8548f006a502d03432356f2a409ae6a98a",
+    "actions": "11d4f72c63c108f2b01d80067ba6add51029828d648003ace0badaf036d274be",
+    "meshCount": 17,
+    "boneCounts": {
+      "BlueMaid • Humanoid": 108
+    },
+    "actionsPresent": [
+      "Idle",
+      "Portrait",
+      "Run",
+      "TailSwing",
+      "Talk",
+      "Walk",
+      "Wave"
+    ],
+    "packedImages": 2,
+    "externalDependencies": [],
+    "contentUnchanged": true
+  },
+  "BlueMaid-VRM.blend": {
+    "meshes": "05ab03fb7deec2f4c743092e3912e018b70ecf1887dc9ed1e18c722cf64a5eee",
+    "bones": "c9191c9a7f12eea713144f5000a7682f995724a35f995d63f66eeed67f18b4b9",
+    "actions": "66a66a32649e355d07ad3a4e5ba7dafa17810137b2661ce01ca02e2cf3085b28",
+    "meshCount": 17,
+    "boneCounts": {
+      "Armature": 108
+    },
+    "actionsPresent": [
+      "T-Pose"
+    ],
+    "packedImages": 2,
+    "externalDependencies": [],
+    "contentUnchanged": true,
+    "humanoidMappings": 54,
+    "springChains": 14,
+    "colliders": 15,
+    "metadataMatchesCandidate": true
+  },
+  "textures": {
+    "Portrait": "3f51484c2b122a8490453ab5a1c080201169c38249010a87c2b320da58f1446b",
+    "Satin": "8738e30eeb33a903622a2010fe16710d09a2130f3d9e5b19c56646b0bc00adcc"
+  }
+}
